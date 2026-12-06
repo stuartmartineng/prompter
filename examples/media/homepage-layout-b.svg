@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500" font-family="Segoe UI, sans-serif">
+<rect width="800" height="500" fill="#fbfaf8"/>
+<rect width="800" height="56" fill="#ffffff"/><rect y="56" width="800" height="1" fill="#e6e3dc"/>
+<text x="28" y="35" font-size="20" font-weight="700" fill="#1d1b17">Pantry</text>
+<text x="560" y="35" font-size="14" fill="#6b665c">Recipes   Collections   Sign in</text>
+<rect x="40" y="80" width="720" height="44" rx="22" fill="#fff" stroke="#d6d2c8"/><text x="64" y="108" font-size="15" fill="#9a9488">Search recipes, ingredients, cuisines…</text>
+<rect x="40" y="140" width="108" height="30" rx="15" fill="#fff1e8" stroke="#f3c6a8"/><text x="56" y="160" font-size="13" fill="#c2410c">Quick</text><rect x="160" y="140" width="108" height="30" rx="15" fill="#fff1e8" stroke="#f3c6a8"/><text x="176" y="160" font-size="13" fill="#c2410c">Vegetarian</text><rect x="280" y="140" width="108" height="30" rx="15" fill="#fff1e8" stroke="#f3c6a8"/><text x="296" y="160" font-size="13" fill="#c2410c">One-pot</text><rect x="400" y="140" width="108" height="30" rx="15" fill="#fff1e8" stroke="#f3c6a8"/><text x="416" y="160" font-size="13" fill="#c2410c">Baking</text><rect x="520" y="140" width="108" height="30" rx="15" fill="#fff1e8" stroke="#f3c6a8"/><text x="536" y="160" font-size="13" fill="#c2410c">Under $10</text>
+<g><rect x="40" y="190" width="170" height="140" rx="10" fill="#fff" stroke="#e6e3dc"/>
+<rect x="40" y="190" width="170" height="86.8" rx="10" fill="#f3c6a8"/><text x="52" y="302.8" font-size="14" font-weight="600" fill="#1d1b17">Lemon orzo</text>
+<text x="52" y="322.8" font-size="12" fill="#6b665c">25 min · Easy</text></g><g><rect x="225" y="190" width="170" height="140" rx="10" fill="#fff" stroke="#e6e3dc"/>
+<rect x="225" y="190" width="170" height="86.8" rx="10" fill="#bfdbfe"/><text x="237" y="302.8" font-size="14" font-weight="600" fill="#1d1b17">Miso salmon</text>
+<text x="237" y="322.8" font-size="12" fill="#6b665c">25 min · Easy</text></g><g><rect x="410" y="190" width="170" height="140" rx="10" fill="#fff" stroke="#e6e3dc"/>
+<rect x="410" y="190" width="170" height="86.8" rx="10" fill="#bbf7d0"/><text x="422" y="302.8" font-size="14" font-weight="600" fill="#1d1b17">Frittata</text>
+<text x="422" y="322.8" font-size="12" fill="#6b665c">25 min · Easy</text></g><g><rect x="595" y="190" width="165" height="140" rx="10" fill="#fff" stroke="#e6e3dc"/>
+<rect x="595" y="190" width="165" height="86.8" rx="10" fill="#fde68a"/><text x="607" y="302.8" font-size="14" font-weight="600" fill="#1d1b17">Dal</text>
+<text x="607" y="322.8" font-size="12" fill="#6b665c">25 min · Easy</text></g>
+<g><rect x="40" y="345" width="170" height="140" rx="10" fill="#fff" stroke="#e6e3dc"/>
+<rect x="40" y="345" width="170" height="86.8" rx="10" fill="#ddd6fe"/><text x="52" y="457.8" font-size="14" font-weight="600" fill="#1d1b17">Ramen</text>
+<text x="52" y="477.8" font-size="12" fill="#6b665c">25 min · Easy</text></g><g><rect x="225" y="345" width="170" height="140" rx="10" fill="#fff" stroke="#e6e3dc"/>
+<rect x="225" y="345" width="170" height="86.8" rx="10" fill="#fecaca"/><text x="237" y="457.8" font-size="14" font-weight="600" fill="#1d1b17">Shakshuka</text>
+<text x="237" y="477.8" font-size="12" fill="#6b665c">25 min · Easy</text></g><g><rect x="410" y="345" width="170" height="140" rx="10" fill="#fff" stroke="#e6e3dc"/>
+<rect x="410" y="345" width="170" height="86.8" rx="10" fill="#a5f3fc"/><text x="422" y="457.8" font-size="14" font-weight="600" fill="#1d1b17">Poke</text>
+<text x="422" y="477.8" font-size="12" fill="#6b665c">25 min · Easy</text></g><g><rect x="595" y="345" width="165" height="140" rx="10" fill="#fff" stroke="#e6e3dc"/>
+<rect x="595" y="345" width="165" height="86.8" rx="10" fill="#e9d5ff"/><text x="607" y="457.8" font-size="14" font-weight="600" fill="#1d1b17">Risotto</text>
+<text x="607" y="477.8" font-size="12" fill="#6b665c">25 min · Easy</text></g>
+</svg>

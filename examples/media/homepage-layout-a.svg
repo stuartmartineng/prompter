@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500" font-family="Segoe UI, sans-serif">
+<rect width="800" height="500" fill="#fbfaf8"/>
+<rect width="800" height="56" fill="#ffffff"/><rect y="56" width="800" height="1" fill="#e6e3dc"/>
+<text x="28" y="35" font-size="20" font-weight="700" fill="#1d1b17">Pantry</text>
+<text x="560" y="35" font-size="14" fill="#6b665c">Recipes   Collections   Sign in</text>
+<rect x="0" y="57" width="800" height="190" fill="#c2410c"/>
+<text x="40" y="140" font-size="34" font-weight="700" fill="#fff">What's for dinner?</text>
+<rect x="40" y="165" width="420" height="44" rx="8" fill="#fff"/><text x="56" y="193" font-size="15" fill="#9a9488">Search 12,000 recipes…</text>
+<g><rect x="40" y="275" width="230" height="200" rx="10" fill="#fff" stroke="#e6e3dc"/>
+<rect x="40" y="275" width="230" height="124" rx="10" fill="#f3c6a8"/><text x="52" y="425" font-size="14" font-weight="600" fill="#1d1b17">Lemon orzo</text>
+<text x="52" y="445" font-size="12" fill="#6b665c">25 min · Easy</text></g><g><rect x="285" y="275" width="230" height="200" rx="10" fill="#fff" stroke="#e6e3dc"/>
+<rect x="285" y="275" width="230" height="124" rx="10" fill="#bfdbfe"/><text x="297" y="425" font-size="14" font-weight="600" fill="#1d1b17">Miso salmon</text>
+<text x="297" y="445" font-size="12" fill="#6b665c">25 min · Easy</text></g><g><rect x="530" y="275" width="230" height="200" rx="10" fill="#fff" stroke="#e6e3dc"/>
+<rect x="530" y="275" width="230" height="124" rx="10" fill="#bbf7d0"/><text x="542" y="425" font-size="14" font-weight="600" fill="#1d1b17">Herb frittata</text>
+<text x="542" y="445" font-size="12" fill="#6b665c">25 min · Easy</text></g>
+</svg>

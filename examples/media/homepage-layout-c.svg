@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500" font-family="Segoe UI, sans-serif">
+<rect width="800" height="500" fill="#fbfaf8"/>
+<rect width="800" height="56" fill="#ffffff"/><rect y="56" width="800" height="1" fill="#e6e3dc"/>
+<text x="28" y="35" font-size="20" font-weight="700" fill="#1d1b17">Pantry</text>
+<text x="560" y="35" font-size="14" fill="#6b665c">Recipes   Collections   Sign in</text>
+<rect x="40" y="80" width="460" height="390" rx="12" fill="#fde68a"/>
+<text x="64" y="380" font-size="13" font-weight="600" fill="#92400e">RECIPE OF THE DAY</text>
+<text x="64" y="414" font-size="28" font-weight="700" fill="#1d1b17">Slow-roasted tomato soup</text>
+<text x="64" y="444" font-size="14" fill="#78716c">45 min · Serves 4</text>
+<text x="525" y="100" font-size="13" font-weight="600" fill="#6b665c">TRENDING</text>
+<rect x="525" y="115" width="235" height="76" rx="10" fill="#fff" stroke="#e6e3dc"/><rect x="535" y="125" width="56" height="56" rx="8" fill="#f3c6a8"/><text x="603" y="150" font-size="14" font-weight="600" fill="#1d1b17">Lemon orzo</text><text x="603" y="170" font-size="12" fill="#6b665c">20 min</text><rect x="525" y="203" width="235" height="76" rx="10" fill="#fff" stroke="#e6e3dc"/><rect x="535" y="213" width="56" height="56" rx="8" fill="#bfdbfe"/><text x="603" y="238" font-size="14" font-weight="600" fill="#1d1b17">Miso salmon</text><text x="603" y="258" font-size="12" fill="#6b665c">25 min</text><rect x="525" y="291" width="235" height="76" rx="10" fill="#fff" stroke="#e6e3dc"/><rect x="535" y="301" width="56" height="56" rx="8" fill="#bbf7d0"/><text x="603" y="326" font-size="14" font-weight="600" fill="#1d1b17">Herb frittata</text><text x="603" y="346" font-size="12" fill="#6b665c">30 min</text><rect x="525" y="379" width="235" height="76" rx="10" fill="#fff" stroke="#e6e3dc"/><rect x="535" y="389" width="56" height="56" rx="8" fill="#fecaca"/><text x="603" y="414" font-size="14" font-weight="600" fill="#1d1b17">Red lentil dal</text><text x="603" y="434" font-size="12" fill="#6b665c">35 min</text>
+</svg>
